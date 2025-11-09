@@ -1,0 +1,2 @@
+# Only standard libraries used, but requirements file is best practice
+# Add external libraries here if needed (e.g., requests, boto3)
